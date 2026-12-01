@@ -25,7 +25,7 @@ Liu Yao is a classical Chinese divination method based on the I Ching (易经), 
 - [iching](https://github.com/chengjun/iching) - Python package reproducing I Ching divination via the yarrow-stalk (蓍草) method.
 - [iching.js](https://github.com/l2yao/iching.js) - JavaScript library for I Ching hexagram casting and lookup.
 - [ichingpy](https://github.com/JinyangWang27/ichingpy) - Python library for Liu Yao (六爻) divination, providing hexagram generation and interpretation utilities.
-- [meihua-yishu](https://github.com/muyen/meihua-yishu) - Python library for 梅花易數 (Plum Blossom) I Ching hexagram casting from time or numbers.
+- [meihua-yishu](https://github.com/muyen/meihua-yishu) - Python scripts and AI-assistant skill for Meihua Yishu (梅花易数, Plum Blossom) hexagram casting from time or numbers.
 
 ## 紫微斗数 (Zi Wei Dou Shu)
 
@@ -47,7 +47,7 @@ BaZi (八字, "Eight Characters") is a Chinese astrological system that derives 
 - [bazi-calculator-by-alvamind](https://github.com/alvamind/bazi-calculator-by-alvamind) - Modern TypeScript BaZi (八字) calculator and analyzer for Node.js, covering Five Elements and Day Master analysis.
 - [bazi-mcp](https://github.com/cantian-ai/bazi-mcp) - Model Context Protocol server that returns BaZi (八字) chart data for use in AI assistants.
 - [bazica](https://github.com/tommitoan/bazica) - Go package that converts solar dates into BaZi (八字) four-pillar charts.
-- [mingli-lab](https://github.com/zhuyep/mingli-lab) - Local-first BaZi (八字 / 天机簿) web book with interactive day-boundary flip Demo and a shareable dual card.
+- [mingli-lab](https://github.com/zhuyep/mingli-lab) - Local-first BaZi (八字) web app (天机簿) that compares charts across the 23:00/00:00 day boundary.
 - [mystilight-8char](https://github.com/mystilight/mystilight-8char) - Pure JavaScript BaZi chart library with no dependencies, featuring a complete Shen Sha (神煞) system based on Yuan Hai Zi Ping.
 
 ## 奇门遁甲 (Qi Men Dun Jia)
@@ -71,7 +71,7 @@ Da Liu Ren (大六壬) is one of the Three Styles (三式) of Chinese divination
 
 Feng Shui (风水) is the Chinese practice of arranging environments in harmony with natural energy flows (气, qi), encompassing compass-based (玄空飞星) and form-based (形势) schools.
 
-- [Feng Shui Room Planner](https://chinesefortunetools.com/feng-shui/room-planner/) - Arrange bedroom furniture on a 2D floor plan and see feedback based on traditional Feng Shui.
+- [Feng Shui Room Planner](https://chinesefortunetools.com/feng-shui/room-planner/) - Browser tool for arranging bedroom furniture on a 2D floor plan, with feedback based on traditional Feng Shui (风水) rules.
 - [Fengshui](https://github.com/funfwo/Fengshui) - Python implementation of Xuan Kong Flying Stars (玄空飞星) chart generation with mountain/water palace interpretation and wealth/study position analysis.
 - [fengshui.js](https://github.com/l2yao/fengshui.js) - JavaScript library for Feng Shui calculations including bagua direction mapping.
 - [FengShuiCompass](https://github.com/0x7A7A6572/FengShuiCompass) - TypeScript Lo Pan (罗盘) compass tool for directional Feng Shui analysis with customizable rings.
@@ -91,11 +91,11 @@ Tools for working with the Chinese lunisolar calendar (农历), the 24 solar ter
 
 ## Learning Resources
 
-- [Chinese Calendar Libraries vs. JPL DE421 — iching.tools](https://iching.tools/en/learn/bazi-calculator-accuracy) - Ten solar term (节气) libraries checked to the second against NASA JPL, with BaZi (八字) pillar edge cases.
+- [Chinese Calendar Libraries vs. JPL DE421 — iching.tools](https://iching.tools/en/learn/bazi-calculator-accuracy) - Article checking ten solar-term (节气) libraries against NASA JPL DE421 to the second, with BaZi (八字) pillar edge cases.
 - [iztro Documentation — Zi Wei Dou Shu Guide](https://docs.iztro.com) - Official documentation for the iztro library, covering Zi Wei Dou Shu palace interpretation, star analysis, and luck-cycle calculation.
 - [Joey Yap's BaZi Profiling Series](https://www.joeyyap.com/bazi) - Structured course materials for BaZi four-pillar analysis from a prominent Malaysian practitioner.
 - [Qi Men Dun Jia Compendium — Joey Yap](https://www.joeyyap.com/qimen) - Reference text covering the theory and practical application of Qi Men Dun Jia.
-- [The Ask Yi I Ching — manpo](https://askyi.app/i-ching-pdf/) - Free Chinese–English translation of the I Ching's 64 hexagrams, CC BY 4.0.
+- [The Ask Yi I Ching — manpo](https://askyi.app/i-ching-pdf/) - Free Chinese–English translation of the I Ching's 64 hexagrams and 384 line texts, licensed CC BY 4.0.
 - [The Astrology of I Ching — W.A. Sherrill & W.K. Chu](https://www.amazon.com/Astrology-I-Ching-W-Sherrill/dp/0140192352) - Classic introduction to Liu Yao divination methodology.
 - [The Complete I Ching — Alfred Huang](https://www.innertraditions.com/books/the-complete-i-ching) - Authoritative English translation of the I Ching with detailed hexagram commentary.
 - [ziwei-doushu-wiki](https://github.com/ziweidoushu-info/ziwei-doushu-wiki) - Open-source Zi Wei Dou Shu wiki covering the 14 main stars, 12 palaces, four transformations (四化), and chart calculation logic.

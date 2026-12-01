@@ -25,7 +25,7 @@
 - [iching](https://github.com/chengjun/iching) - 使用蓍草法还原《易经》占卜的 Python 库。
 - [iching.js](https://github.com/l2yao/iching.js) - 用于《易经》起卦与卦象查询的 JavaScript 库。
 - [ichingpy](https://github.com/JinyangWang27/ichingpy) - 用于六爻占卜的 Python 库，提供起卦与卦象解释工具。
-- [meihua-yishu](https://github.com/muyen/meihua-yishu) - 用于梅花易數起卦的 Python 库，支持按时间或数字起卦并解读卦象。
+- [meihua-yishu](https://github.com/muyen/meihua-yishu) - 梅花易数起卦的 Python 脚本与 AI 助手技能，支持按时间或数字起卦并解读卦象。
 
 ## 紫微斗数 (Zi Wei Dou Shu)
 
@@ -33,7 +33,7 @@
 
 - [dart_iztro](https://github.com/EdwinXiang/dart_iztro) - 用于紫微斗数与八字排盘的 Dart/Flutter 库，支持真太阳时与多语言。
 - [fortel-ziweidoushu](https://github.com/airicyu/fortel-ziweidoushu) - 中州派风格的紫微斗数排盘 JavaScript/TypeScript 库。
-- [iYarrow](https://iyarrow.xyz) - 提供紫微斗数排盘与易经起卦的网页应用，命盘与完整解读免费。
+- [iYarrow](https://iyarrow.xyz) - 提供紫微斗数排盘与易经起卦的网页应用，含免费解读额度。
 - [iztro](https://github.com/sylarlong/iztro) - 用于紫微斗数排盘的 JavaScript/TypeScript 库，提供宫位、星曜及大限流年数据。
 - [py-iztro](https://github.com/x-haose/py-iztro) - iztro 的 Python 移植版，用于紫微斗数排盘与解读，用法与原版完全一致。
 - [ziwei-chart-calculator](https://github.com/kcy1989/ziwei-chart-calculator) - 带交互式宫格展示的紫微斗数排盘 WordPress 插件，以中州派风格为主。
@@ -47,7 +47,7 @@
 - [bazi-calculator-by-alvamind](https://github.com/alvamind/bazi-calculator-by-alvamind) - 面向 Node.js 的现代 TypeScript 八字计算与分析库，涵盖五行与日主分析。
 - [bazi-mcp](https://github.com/cantian-ai/bazi-mcp) - 返回八字命盘数据、供 AI 助手调用的 Model Context Protocol 服务器。
 - [bazica](https://github.com/tommitoan/bazica) - 将公历日期转换为八字四柱的 Go 库。
-- [mingli-lab（天机簿）](https://github.com/zhuyep/mingli-lab) - 本地优先的八字命书 Web 应用，支持当场拨动 00:00/23:00 换日对照，并可保存分享双口径卡片。
+- [mingli-lab](https://github.com/zhuyep/mingli-lab) - 本地优先的八字网页应用（天机簿），可对照 23:00/00:00 换日前后的命盘差异。
 - [mystilight-8char](https://github.com/mystilight/mystilight-8char) - 首个基于纯 JavaScript 无依赖的八字排盘库，具有完整的神煞系统，根据渊海子平原文发表的八字排盘原理。
 
 ## 奇门遁甲 (Qi Men Dun Jia)
@@ -71,7 +71,7 @@
 
 风水是中国通过合理布局环境以顺应自然气场（气）的传统实践，主要分为玄空飞星派（理气）和形势派两大流派。
 
-- [Feng Shui Room Planner](https://chinesefortunetools.com/feng-shui/room-planner/) - 在二维平面图中布置卧室家具，并查看基于传统风水规则的布局反馈。
+- [Feng Shui Room Planner](https://chinesefortunetools.com/feng-shui/room-planner/) - 网页工具，可在二维平面图中布置卧室家具，并根据传统风水规则获得布局反馈。
 - [Fengshui](https://github.com/funfwo/Fengshui) - 按照玄空飞星法排盘的 Python 实现，可给出山向飞星解释及文昌位、财位等分析。
 - [fengshui.js](https://github.com/l2yao/fengshui.js) - 用于风水计算的 JavaScript 库，包含八卦方位映射功能。
 - [FengShuiCompass](https://github.com/0x7A7A6572/FengShuiCompass) - 用于风水方位分析的 TypeScript 数字罗盘工具，支持自定义盘面。
@@ -91,10 +91,11 @@
 
 ## 学习资源
 
-- [中国历法库与 JPL DE421 逐秒对照 — iching.tools](https://iching.tools/zh-CN/learn/bazi-calculator-accuracy) - 用 NASA JPL 星历逐秒核对十个节气/历法库，并列出八字四柱的边界案例。
+- [中国历法库与 JPL DE421 逐秒对照 — iching.tools](https://iching.tools/zh-CN/learn/bazi-calculator-accuracy) - 以 NASA JPL DE421 星历逐秒核对十个节气/历法库的文章，并列出八字四柱的边界案例。
 - [iztro 官方文档 — 紫微斗数指南](https://docs.iztro.com) - iztro 库的官方文档，涵盖紫微斗数宫位解读、星曜分析及大限流年计算。
 - [Joey Yap 八字系列课程](https://www.joeyyap.com/) - 由知名马来西亚命理师主讲的八字四柱系统课程教材。
 - [《奇门遁甲大全》— Joey Yap](https://www.joeyyap.com/) - 涵盖奇门遁甲理论与实践应用的参考专著。
+- [The Ask Yi I Ching — manpo](https://askyi.app/i-ching-pdf/) - 免费的《易经》中英对照译本，收录六十四卦卦辞与三百八十四爻辞，采用 CC BY 4.0 授权。
 - [《易经占星》— W.A. Sherrill & W.K. Chu](https://www.amazon.com/Astrology-I-Ching-W-Sherrill/dp/0140192352) - 六爻占卜方法论的经典入门著作。
 - [《完整易经》— Alfred Huang](https://www.innertraditions.com/books/the-complete-i-ching) - 权威英文版易经译注，附详细卦象解析。
 - [ziwei-doushu-wiki](https://github.com/ziweidoushu-info/ziwei-doushu-wiki) - 紫微斗数开源知识库，涵盖十四主星、十二宫位、四化飞星及排盘逻辑全解析。
