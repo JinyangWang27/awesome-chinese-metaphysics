@@ -1,6 +1,6 @@
 # 中华玄学资源大全 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-> 精心整理的中华玄学相关工具、库与资源列表，涵盖六爻与易经、紫微斗数、八字、奇门遁甲、大六壬、风水及中国历法（农历/节气）。
+> 中国传统的占卜、命理与堪舆体系，包括六爻与易经、紫微斗数、八字、奇门遁甲、大六壬、风水及中国历法（农历/节气）。
 
 其他语言: [English](README.md)
 
@@ -62,7 +62,6 @@
 大六壬是中国术数“三式”之一，依据天地盘、四课、三传起课进行占卜。
 
 - [daliuren-web-engine](https://github.com/d1210182010/daliuren-web-engine) - 采用昼夜双算法、可输出 AI 友好结构化数据的大六壬 Python 网页引擎。
-- [daliuren_ok](https://github.com/zolagz/daliuren_ok) - 轻量级大六壬起课 Python 库。
 - [kinliuren](https://github.com/kentang2017/kinliuren) - 支持四课、三传并带 Streamlit 网页应用的大六壬 Python 库。
 
 ## 风水 (Feng Shui)
@@ -70,7 +69,6 @@
 风水是中国通过合理布局环境以顺应自然气场（气）的传统实践，主要分为玄空飞星派（理气）和形势派两大流派。
 
 - [Feng Shui Room Planner](https://chinesefortunetools.com/feng-shui/room-planner/) - 网页工具，可在二维平面图中布置卧室家具，并根据传统风水规则获得布局反馈。
-- [Fengshui](https://github.com/funfwo/Fengshui) - 按照玄空飞星法排盘的 Python 实现，可给出山向飞星解释及文昌位、财位等分析。
 - [FengShuiCompass](https://github.com/0x7A7A6572/FengShuiCompass) - 用于风水方位分析的 TypeScript 数字罗盘工具，支持自定义盘面。
 - [mikaboshi](https://github.com/minagawah/mikaboshi) - 提供八卦、干支、九星等风水基础计算的 Rust 库。
 
