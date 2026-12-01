@@ -6,10 +6,10 @@ Thank you for considering a contribution to **Awesome Chinese Metaphysics**! Thi
 
 Before submitting an entry, make sure it meets **all** of the following criteria:
 
-- **Relevant** — The project or resource is directly related to at least one of the covered systems: 六爻 (Liu Yao), 紫微斗数 (Zi Wei Dou Shu), 八字 (BaZi), 奇门遁甲 (Qi Men Dun Jia), 风水 (Feng Shui), or 农历/节气 (Chinese Calendar).
+- **Relevant** — The project or resource is directly related to at least one of the covered systems: 六爻 (Liu Yao) and the I Ching (易经), 紫微斗数 (Zi Wei Dou Shu), 八字 (BaZi), 奇门遁甲 (Qi Men Dun Jia), 大六壬 (Da Liu Ren), 风水 (Feng Shui), or 农历/节气 (Chinese Calendar).
 - **Functional** — Software projects must be usable (installable or runnable). Abandoned projects with no recent maintenance and no community activity are generally not accepted.
 - **Documented** — The project must have at minimum a README or equivalent documentation explaining how to use it.
-- **Open or Accessible** — Prefer open-source projects. Commercial products and paid learning resources may be included if they are widely recognised and genuinely valuable to practitioners.
+- **Open or Accessible** — Prefer open-source projects. Free closed-source websites and apps may be included if they offer something the open-source entries do not. Paid or freemium products and paid learning resources may be included only if they are widely recognised and genuinely valuable to practitioners.
 - **Not a duplicate** — Check that a very similar entry does not already exist in the list.
 
 ## Format Rules
