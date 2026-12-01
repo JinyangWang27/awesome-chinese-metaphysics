@@ -1,6 +1,6 @@
 # Awesome Chinese Metaphysics [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-> A curated list of tools, libraries, and resources related to Chinese metaphysics systems — including 六爻 (Liu Yao) and the I Ching (易经), 紫微斗数 (Zi Wei Dou Shu), 八字 (BaZi), 奇门遁甲 (Qi Men Dun Jia), 大六壬 (Da Liu Ren), 风水 (Feng Shui), and the Chinese calendar (农历/节气).
+> Traditional Chinese systems of divination, astrology, and geomancy, including 六爻 (Liu Yao) and the I Ching (易经), 紫微斗数 (Zi Wei Dou Shu), 八字 (BaZi), 奇门遁甲 (Qi Men Dun Jia), 大六壬 (Da Liu Ren), 风水 (Feng Shui), and the Chinese calendar (农历/节气).
 
 Read this in: [中文](README_CN.md)
 
@@ -62,7 +62,6 @@ Qi Men Dun Jia (奇门遁甲) is an advanced Chinese metaphysical system used fo
 Da Liu Ren (大六壬) is one of the Three Styles (三式) of Chinese divination, casting a chart from the Heavenly and Earthly plates (天地盘), Four Lessons (四课), and Three Transmissions (三传).
 
 - [daliuren-web-engine](https://github.com/d1210182010/daliuren-web-engine) - Python Da Liu Ren (大六壬) web engine with day/night algorithms and AI-ready structured output.
-- [daliuren_ok](https://github.com/zolagz/daliuren_ok) - Lightweight Python package for casting Da Liu Ren (大六壬) charts.
 - [kinliuren](https://github.com/kentang2017/kinliuren) - Python package for Da Liu Ren (大六壬) with Four Lessons, Three Transmissions, and a Streamlit web app.
 
 ## 风水 (Feng Shui)
@@ -70,7 +69,6 @@ Da Liu Ren (大六壬) is one of the Three Styles (三式) of Chinese divination
 Feng Shui (风水) is the Chinese practice of arranging environments in harmony with natural energy flows (气, qi), encompassing compass-based (玄空飞星) and form-based (形势) schools.
 
 - [Feng Shui Room Planner](https://chinesefortunetools.com/feng-shui/room-planner/) - Browser tool for arranging bedroom furniture, with feedback based on Feng Shui (风水) rules.
-- [Fengshui](https://github.com/funfwo/Fengshui) - Python Xuan Kong Flying Stars (玄空飞星) chart generator with mountain and water star interpretation.
 - [FengShuiCompass](https://github.com/0x7A7A6572/FengShuiCompass) - TypeScript Lo Pan (罗盘) compass tool for directional Feng Shui analysis with customizable rings.
 - [mikaboshi](https://github.com/minagawah/mikaboshi) - Rust library of Feng Shui (风水) primitives: Ba Gua (八卦), Gan Zhi (干支), and the Nine Stars (九星).
 
