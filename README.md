@@ -91,6 +91,7 @@ Tools for working with the Chinese lunisolar calendar (农历), the 24 solar ter
 - [Chinese Calendar Libraries vs. JPL DE421 — iching.tools](https://iching.tools/en/learn/bazi-calculator-accuracy) - Article testing ten solar-term (节气) libraries against NASA JPL DE421, with BaZi (八字) edge cases.
 - [iztro Documentation — Zi Wei Dou Shu Guide](https://docs.iztro.com) - Official iztro docs covering Zi Wei Dou Shu palaces, stars, and luck-cycle calculation.
 - [Joey Yap's BaZi Profiling Series](https://www.joeyyap.com/bazi) - Structured course materials for BaZi four-pillar analysis from a prominent Malaysian practitioner.
+- [Michael Agent Lab — Free I Ching, BaZi and Zi Wei Lessons](https://mm7382.github.io/learn/en/) - Free bilingual lessons on I Ching (易经), BaZi (八字) and Zi Wei Dou Shu (紫微斗数), no login or ads.
 - [Qi Men Dun Jia Compendium — Joey Yap](https://www.joeyyap.com/qimen) - Reference text covering the theory and practical application of Qi Men Dun Jia.
 - [The Ask Yi I Ching — manpo](https://askyi.app/i-ching-pdf/) - Free Chinese–English I Ching translation of all 64 hexagrams and 384 line texts, CC BY 4.0.
 - [The Astrology of I Ching — W.A. Sherrill & W.K. Chu](https://www.amazon.com/Astrology-I-Ching-W-Sherrill/dp/0140192352) - Classic introduction to Liu Yao divination methodology.
