@@ -9,6 +9,7 @@
 - [六爻 / 易经 (Liu Yao / I Ching)](#六爻--易经-liu-yao--i-ching)
 - [紫微斗数 (Zi Wei Dou Shu)](#紫微斗数-zi-wei-dou-shu)
 - [八字 (BaZi)](#八字-bazi)
+- [铁板神数 (Tieban ShenShu)](#铁板神数-tieban-shenshu)
 - [奇门遁甲 (Qi Men Dun Jia)](#奇门遁甲-qi-men-dun-jia)
 - [大六壬 (Da Liu Ren)](#大六壬-da-liu-ren)
 - [风水 (Feng Shui)](#风水-feng-shui)
@@ -48,6 +49,14 @@
 - [bazica](https://github.com/tommitoan/bazica) - 将公历日期转换为八字四柱的 Go 库。
 - [mingli-lab](https://github.com/zhuyep/mingli-lab) - 本地优先的八字网页应用（天机簿），可对照 23:00/00:00 换日前后的命盘差异。
 - [mystilight-8char](https://github.com/mystilight/mystilight-8char) - 无依赖的纯 JavaScript 八字排盘库，内置依据《渊海子平》整理的完整神煞系统。
+
+## 铁板神数 (Tieban ShenShu)
+
+铁板神数（又作鐵板神數、铁版神数）是托名北宋邵雍的中国术数体系。与八字同样以四柱起盘，但会借六亲信息（父母生肖、兄弟人数、配偶属相）逐刻覆按，把出生时刻收敛到确切的「刻」与「分」，再对应到编号条文。所谓「板上钉钉」，指的就是时刻收敛之后，只落一条。
+
+- [Tieban Shenshu](https://github.com/tiebanshenshuapp-bot/tiebanshenshu) - 铁板神数公开研究知识库，含四语文档、带真太阳时的浏览器四柱排盘与八个教学工具（代码 MIT、文档 CC BY 4.0）。
+- [TiebanshenshuOS](https://github.com/Nanphy/TiebanshenshuOS) - 基于网页的先天考刻推演系统。
+- [TransformerShenShu](https://github.com/luluxinxin-love/TransformerShenShu) - 用 Transformer 从四柱与六亲重现铁板神数取数的研究项目。
 
 ## 奇门遁甲 (Qi Men Dun Jia)
 
