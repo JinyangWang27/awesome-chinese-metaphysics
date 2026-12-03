@@ -9,6 +9,7 @@ Read this in: [中文](README_CN.md)
 - [六爻 / 易经 (Liu Yao / I Ching)](#六爻--易经-liu-yao--i-ching)
 - [紫微斗数 (Zi Wei Dou Shu)](#紫微斗数-zi-wei-dou-shu)
 - [八字 (BaZi)](#八字-bazi)
+- [铁板神数 (Tieban Shenshu)](#铁板神数-tieban-shenshu)
 - [奇门遁甲 (Qi Men Dun Jia)](#奇门遁甲-qi-men-dun-jia)
 - [大六壬 (Da Liu Ren)](#大六壬-da-liu-ren)
 - [风水 (Feng Shui)](#风水-feng-shui)
@@ -48,6 +49,14 @@ BaZi (八字, "Eight Characters") is a Chinese astrological system that derives 
 - [bazica](https://github.com/tommitoan/bazica) - Go package that converts solar dates into BaZi (八字) four-pillar charts.
 - [mingli-lab](https://github.com/zhuyep/mingli-lab) - Local-first BaZi (八字) web app (天机簿) that compares charts across the 23:00/00:00 day boundary.
 - [mystilight-8char](https://github.com/mystilight/mystilight-8char) - Dependency-free JavaScript BaZi (八字) library with a full Shen Sha (神煞) system from Yuan Hai Zi Ping.
+
+## 铁板神数 (Tieban Shenshu)
+
+Tieban Shenshu (铁板神数, also written 鐵板神數 / 铁版神数) is a Chinese metaphysical system attributed to Shao Yong (邵雍) of the Northern Song. It derives a four-pillar chart as BaZi does, then uses kin data — parents' and spouse's zodiac animals, sibling counts — to converge the birth time down to the exact ke (刻) and fen (分), before mapping that single converged time onto a numbered verse corpus. The name means "nailed to the iron plate": one time in, one verse out.
+
+- [Tieban Shenshu](https://github.com/tiebanshenshuapp-bot/tiebanshenshu) - Open research library (知识库) with four-language documentation, a browser-based four-pillar chart with true solar time, and eight teaching tools.
+- [TiebanshenshuOS](https://github.com/Nanphy/TiebanshenshuOS) - Web-based system for prior-heaven ke-convergence (先天考刻) derivation.
+- [TransformerShenShu](https://github.com/luluxinxin-love/TransformerShenShu) - Transformer-based reproduction of Tieban Shenshu number derivation from four pillars and kin data.
 
 ## 奇门遁甲 (Qi Men Dun Jia)
 
