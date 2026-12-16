@@ -46,6 +46,7 @@
 - [bazi-calculator-by-alvamind](https://github.com/alvamind/bazi-calculator-by-alvamind) - 面向 Node.js 的现代 TypeScript 八字计算与分析库，涵盖五行与日主分析。
 - [bazi-mcp](https://github.com/cantian-ai/bazi-mcp) - 返回八字命盘数据、供 AI 助手调用的 Model Context Protocol 服务器。
 - [bazica](https://github.com/tommitoan/bazica) - 将公历日期转换为八字四柱的 Go 库。
+- [DaoPaths](https://daopaths.com) - 免费多语言八字、紫微斗数与易经排盘工具，每条规则均标注古籍出处。
 - [mingli-lab](https://github.com/zhuyep/mingli-lab) - 本地优先的八字网页应用（天机簿），可对照 23:00/00:00 换日前后的命盘差异。
 - [mystilight-8char](https://github.com/mystilight/mystilight-8char) - 无依赖的纯 JavaScript 八字排盘库，内置依据《渊海子平》整理的完整神煞系统。
 
