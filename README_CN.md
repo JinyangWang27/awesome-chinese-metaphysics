@@ -48,6 +48,7 @@
 - [bazica](https://github.com/tommitoan/bazica) - 将公历日期转换为八字四柱的 Go 库。
 - [mingli-lab](https://github.com/zhuyep/mingli-lab) - 本地优先的八字网页应用（天机簿），可对照 23:00/00:00 换日前后的命盘差异。
 - [mystilight-8char](https://github.com/mystilight/mystilight-8char) - 无依赖的纯 JavaScript 八字排盘库，内置依据《渊海子平》整理的完整神煞系统。
+- [Shanyin Skills](https://github.com/East-ES/shanyin-skills) - 离线八字排盘工具，交节当天出生且时辰不详时列出交节前后的两组结果。
 
 ## 奇门遁甲 (Qi Men Dun Jia)
 
