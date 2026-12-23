@@ -23,8 +23,10 @@
 
 - [divination-liuyao](https://github.com/SmallTeddyGames/divination-liuyao) - 基于《周易》的六爻占卜 TypeScript 库，支持起卦与卦象解读。
 - [iching](https://github.com/chengjun/iching) - 使用蓍草法还原《易经》占卜的 Python 库。
+- [iching-changing-lines](https://github.com/chancelu/iching-changing-lines) - 零依赖的 TypeScript 易经六爻变爻（6、7、8、9）确定性计算引擎与 CLI 工具。
 - [ichingpy](https://github.com/JinyangWang27/ichingpy) - 用于六爻占卜的 Python 库，提供起卦与卦象解释工具。
 - [meihua-yishu](https://github.com/muyen/meihua-yishu) - 梅花易数起卦的 Python 脚本与 AI 助手技能，支持按时间或数字起卦并解读卦象。
+- [Yarrow](https://www.yarrow.life) - 免费提供六爻、八字、奇门与风水确定性排盘工具及公开 MCP 服务的网页应用。
 
 ## 紫微斗数 (Zi Wei Dou Shu)
 
