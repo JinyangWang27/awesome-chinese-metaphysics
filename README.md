@@ -35,6 +35,7 @@ Zi Wei Dou Shu is a form of Chinese astrology that maps a birth chart onto a 12-
 - [iYarrow](https://iyarrow.xyz) - Web app for Zi Wei Dou Shu (紫微斗数) natal charts and I Ching casting, with a free reading tier.
 - [iztro](https://github.com/sylarlong/iztro) - TypeScript library for Zi Wei Dou Shu (紫微斗数) charts with palace, star, and luck-cycle data.
 - [py-iztro](https://github.com/x-haose/py-iztro) - API-compatible Python port of iztro for Zi Wei Dou Shu (紫微斗数) chart generation.
+- [Xingjian (星鉴)](https://chengzhiying12-ux.github.io/ziwei/en/) - Free browser tool with readings on twelve topics and a five-year outlook in English and Chinese.
 - [ziwei-chart-calculator](https://github.com/kcy1989/ziwei-chart-calculator) - WordPress plugin for interactive Zi Wei Dou Shu (紫微斗数) charts in the Zhong Zhou school (中州派) style.
 
 ## 八字 (BaZi)

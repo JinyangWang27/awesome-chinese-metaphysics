@@ -35,6 +35,7 @@
 - [iYarrow](https://iyarrow.xyz) - 提供紫微斗数排盘与易经起卦的网页应用，含免费解读额度。
 - [iztro](https://github.com/sylarlong/iztro) - 用于紫微斗数排盘的 JavaScript/TypeScript 库，提供宫位、星曜及大限流年数据。
 - [py-iztro](https://github.com/x-haose/py-iztro) - iztro 的 Python 移植版，用于紫微斗数排盘与解读，用法与原版完全一致。
+- [Xingjian (星鉴)](https://chengzhiying12-ux.github.io/ziwei/) - 在浏览器中免费排盘，提供中英文十二项解读和未来五年的逐年分析。
 - [ziwei-chart-calculator](https://github.com/kcy1989/ziwei-chart-calculator) - 带交互式宫格展示的紫微斗数排盘 WordPress 插件，采用中州派风格。
 
 ## 八字 (BaZi)
