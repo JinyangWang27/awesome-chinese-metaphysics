@@ -47,6 +47,7 @@ BaZi (八字, "Eight Characters") is a Chinese astrological system that derives 
 - [bazi-mcp](https://github.com/cantian-ai/bazi-mcp) - Model Context Protocol server that returns BaZi (八字) chart data for use in AI assistants.
 - [bazica](https://github.com/tommitoan/bazica) - Go package that converts solar dates into BaZi (八字) four-pillar charts.
 - [mingli-lab](https://github.com/zhuyep/mingli-lab) - Local-first BaZi (八字) web app (天机簿) that compares charts across the 23:00/00:00 day boundary.
+- [MingPanLab](https://mingpanlab.com/guides/bazi-four-pillars-methodology) - Free BaZi (八字) calculators with public solar-term, day-rollover, and true-solar-time rules.
 - [mystilight-8char](https://github.com/mystilight/mystilight-8char) - Dependency-free JavaScript BaZi (八字) library with a full Shen Sha (神煞) system from Yuan Hai Zi Ping.
 
 ## 奇门遁甲 (Qi Men Dun Jia)
