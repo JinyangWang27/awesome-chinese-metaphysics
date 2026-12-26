@@ -49,6 +49,7 @@ BaZi (八字, "Eight Characters") is a Chinese astrological system that derives 
 - [mingli-lab](https://github.com/zhuyep/mingli-lab) - Local-first BaZi (八字) web app (天机簿) that compares charts across the 23:00/00:00 day boundary.
 - [mystilight-8char](https://github.com/mystilight/mystilight-8char) - Dependency-free JavaScript BaZi (八字) library with a full Shen Sha (神煞) system from Yuan Hai Zi Ping.
 - [Shanyin Skills](https://github.com/East-ES/shanyin-skills) - Offline BaZi (八字) tools that show both charts when the birth time on a boundary date is unknown.
+- [SmartBaZi](https://smartbazi.com/) - Multilingual True Solar Time BaZi (八字) calculator with Ten Gods, Da Yun, and paid AI reports.
 
 ## 奇门遁甲 (Qi Men Dun Jia)
 
