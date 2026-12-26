@@ -9,7 +9,8 @@ Before submitting an entry, make sure it meets **all** of the following criteria
 - **Relevant** — The project or resource is directly related to at least one of the covered systems: 六爻 (Liu Yao) and the I Ching (易经), 紫微斗数 (Zi Wei Dou Shu), 八字 (BaZi), 奇门遁甲 (Qi Men Dun Jia), 大六壬 (Da Liu Ren), 风水 (Feng Shui), or 农历/节气 (Chinese Calendar).
 - **Functional** — Software projects must be usable (installable or runnable). Abandoned projects with no recent maintenance and no community activity are generally not accepted.
 - **Documented** — The project must have at minimum a README or equivalent documentation explaining how to use it.
-- **Open or Accessible** — Prefer open-source projects. Free closed-source websites and apps may be included if they offer something the open-source entries do not. Paid or freemium products and paid learning resources may be included only if they are widely recognised and genuinely valuable to practitioners.
+- **Open or Accessible** — Prefer open-source projects. Free closed-source websites and apps may be included if they offer something the open-source entries do not. Freemium products must meet the same test, their free part must be useful on its own (not just a trial or preview), and the description must mention the paid features. Fully paid products and learning resources may be included only if they are widely recognised and genuinely valuable to practitioners.
+- **Established** — The project must have been publicly available for at least 30 days. This applies to pull requests opened on or after 27 December 2026.
 - **Not a duplicate** — Check that a very similar entry does not already exist in the list.
 
 ## Format Rules
@@ -48,7 +49,9 @@ If you believe an important Chinese metaphysics topic is missing from the list, 
 3. **Run a spell-check** on your additions.
 4. Open a pull request against the `main` branch of this repository.
 5. Fill in the [pull request template](.github/PULL_REQUEST_TEMPLATE.md) completely.
-6. Be prepared to respond to reviewer feedback within a reasonable time.
+6. If you made, maintain, or work for the project, say so in the pull request. Submitting your own work is welcome.
+7. Submit one entry per pull request, unless you are proposing a new section.
+8. Be prepared to respond to reviewer feedback within a reasonable time.
 
 ### Checklist Before Opening a PR
 
@@ -58,6 +61,7 @@ If you believe an important Chinese metaphysics topic is missing from the list, 
 - [ ] I have placed the entry in the correct section and in alphabetical order.
 - [ ] I have read the quality standards and my entry meets all of them.
 - [ ] I have not submitted a duplicate entry.
+- [ ] I have disclosed any connection I have to the project.
 
 ## Reporting Issues
 
