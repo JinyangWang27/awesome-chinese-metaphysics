@@ -42,7 +42,6 @@ Zi Wei Dou Shu is a form of Chinese astrology that maps a birth chart onto a 12-
 BaZi (八字, "Eight Characters") is a Chinese astrological system that derives a four-pillar chart from a person's birth year, month, day, and hour using the Heavenly Stems (天干) and Earthly Branches (地支).
 
 - [bazi](https://github.com/china-testing/bazi) - Python BaZi (八字) chart software with clash and combination analysis, plus matchmaking.
-- [bazi-api](https://github.com/shiya-elemarth/bazi-api) - BaZi (八字) calculation API built on lunar-javascript, returning structured chart data.
 - [bazi-calculator-by-alvamind](https://github.com/alvamind/bazi-calculator-by-alvamind) - TypeScript BaZi (八字) calculator for Node.js with Five Elements and Day Master analysis.
 - [bazi-mcp](https://github.com/cantian-ai/bazi-mcp) - Model Context Protocol server that returns BaZi (八字) chart data for use in AI assistants.
 - [bazica](https://github.com/tommitoan/bazica) - Go package that converts solar dates into BaZi (八字) four-pillar charts.
@@ -90,10 +89,8 @@ Tools for working with the Chinese lunisolar calendar (农历), the 24 solar ter
 
 - [Chinese Calendar Libraries vs. JPL DE421 — iching.tools](https://iching.tools/en/learn/bazi-calculator-accuracy) - Article testing ten solar-term (节气) libraries against NASA JPL DE421, with BaZi (八字) edge cases.
 - [iztro Documentation — Zi Wei Dou Shu Guide](https://docs.iztro.com) - Official iztro docs covering Zi Wei Dou Shu palaces, stars, and luck-cycle calculation.
-- [Joey Yap's BaZi Profiling Series](https://www.joeyyap.com/bazi) - Structured course materials for BaZi four-pillar analysis from a prominent Malaysian practitioner.
-- [Qi Men Dun Jia Compendium — Joey Yap](https://www.joeyyap.com/qimen) - Reference text covering the theory and practical application of Qi Men Dun Jia.
 - [The Ask Yi I Ching — manpo](https://askyi.app/i-ching-pdf/) - Free Chinese–English I Ching translation of all 64 hexagrams and 384 line texts, CC BY 4.0.
-- [The Astrology of I Ching — W.A. Sherrill & W.K. Chu](https://www.amazon.com/Astrology-I-Ching-W-Sherrill/dp/0140192352) - Classic introduction to Liu Yao divination methodology.
+- [The Astrology of I Ching — W.A. Sherrill & W.K. Chu](https://openlibrary.org/works/OL19050550W) - Book on a Chinese astrology system that derives I Ching (易经) hexagrams from a birth date.
 - [The Complete I Ching — Alfred Huang](https://www.innertraditions.com/books/the-complete-i-ching) - Authoritative English translation of the I Ching with detailed hexagram commentary.
 - [ziwei-doushu-wiki](https://github.com/ziweidoushu-info/ziwei-doushu-wiki) - Open-source Zi Wei Dou Shu wiki on the 14 main stars, 12 palaces, and Four Transformations (四化).
 

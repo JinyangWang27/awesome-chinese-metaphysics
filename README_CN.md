@@ -42,7 +42,6 @@
 八字（又称四柱命理）是中国命理学体系，根据出生的年、月、日、时，结合天干地支推算出四柱命盘，并进行分析解读。
 
 - [bazi](https://github.com/china-testing/bazi) - Python 八字排盘软件，清晰展示冲刑合会、阴阳等关系，并有合婚、风水等功能。
-- [bazi-api](https://github.com/shiya-elemarth/bazi-api) - 基于 lunar-javascript 的八字计算 API，返回结构化命盘数据。
 - [bazi-calculator-by-alvamind](https://github.com/alvamind/bazi-calculator-by-alvamind) - 面向 Node.js 的现代 TypeScript 八字计算与分析库，涵盖五行与日主分析。
 - [bazi-mcp](https://github.com/cantian-ai/bazi-mcp) - 返回八字命盘数据、供 AI 助手调用的 Model Context Protocol 服务器。
 - [bazica](https://github.com/tommitoan/bazica) - 将公历日期转换为八字四柱的 Go 库。
@@ -89,10 +88,8 @@
 
 - [中国历法库与 JPL DE421 逐秒对照 — iching.tools](https://iching.tools/zh-CN/learn/bazi-calculator-accuracy) - 以 NASA JPL DE421 星历逐秒核对十个节气/历法库的文章，并列出八字四柱的边界案例。
 - [iztro 官方文档 — 紫微斗数指南](https://docs.iztro.com) - iztro 库的官方文档，涵盖紫微斗数宫位解读、星曜分析及大限流年计算。
-- [Joey Yap 八字系列课程](https://www.joeyyap.com/bazi) - 由知名马来西亚命理师主讲的八字四柱系统课程教材。
-- [《奇门遁甲大全》— Joey Yap](https://www.joeyyap.com/qimen) - 涵盖奇门遁甲理论与实践应用的参考专著。
 - [The Ask Yi I Ching — manpo](https://askyi.app/i-ching-pdf/) - 免费的《易经》中英对照译本，收录六十四卦卦辞与三百八十四爻辞，采用 CC BY 4.0 授权。
-- [《易经占星》— W.A. Sherrill & W.K. Chu](https://www.amazon.com/Astrology-I-Ching-W-Sherrill/dp/0140192352) - 六爻占卜方法论的经典入门著作。
+- [《易经占星》— W.A. Sherrill & W.K. Chu](https://openlibrary.org/works/OL19050550W) - 介绍以出生时间推导易经卦象的中国命理体系的英文著作。
 - [《完整易经》— Alfred Huang](https://www.innertraditions.com/books/the-complete-i-ching) - 权威英文版易经译注，附详细卦象解析。
 - [ziwei-doushu-wiki](https://github.com/ziweidoushu-info/ziwei-doushu-wiki) - 紫微斗数开源知识库，涵盖十四主星、十二宫位、四化飞星及排盘逻辑全解析。
 
