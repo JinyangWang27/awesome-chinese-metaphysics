@@ -10,6 +10,7 @@
 - [ ] I have placed the entry in the correct section and in alphabetical order.
 - [ ] I have read the [contribution guidelines](../CONTRIBUTING.md) and my entry meets all quality standards.
 - [ ] My addition is not a duplicate of an existing entry.
+- [ ] I have disclosed any connection I have to the project (author, maintainer, or employee).
 
 ## Type of Change
 
