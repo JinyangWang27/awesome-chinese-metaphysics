@@ -23,8 +23,10 @@ Liu Yao is a classical Chinese divination method based on the I Ching (易经), 
 
 - [divination-liuyao](https://github.com/SmallTeddyGames/divination-liuyao) - TypeScript library for Liu Yao (六爻) hexagram casting and interpretation based on the I Ching.
 - [iching](https://github.com/chengjun/iching) - Python package reproducing I Ching divination via the yarrow-stalk (蓍草) method.
+- [iching-changing-lines](https://github.com/chancelu/iching-changing-lines) - Zero-dependency TypeScript I Ching (易经) changing-lines (6, 7, 8, 9) engine and CLI.
 - [ichingpy](https://github.com/JinyangWang27/ichingpy) - Python library for Liu Yao (六爻) divination, with hexagram generation and interpretation.
 - [meihua-yishu](https://github.com/muyen/meihua-yishu) - Python scripts and AI-assistant skill for Meihua Yishu (梅花易数) casting from time or numbers.
+- [Yarrow](https://www.yarrow.life) - Web app with free deterministic I Ching, BaZi, Qi Men, and Feng Shui calculators plus a public MCP server.
 
 ## 紫微斗数 (Zi Wei Dou Shu)
 
