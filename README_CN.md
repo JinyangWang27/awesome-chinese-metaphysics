@@ -50,6 +50,7 @@
 - [mystilight-8char](https://github.com/mystilight/mystilight-8char) - 无依赖的纯 JavaScript 八字排盘库，内置依据《渊海子平》整理的完整神煞系统。
 - [NorthStar Fate](https://northstarfate.com/) - 免费的网页八字计算器，提供四柱、大运、真太阳时与历史时区修正。
 - [Shanyin Skills](https://github.com/East-ES/shanyin-skills) - 离线八字排盘工具，交节当天出生且时辰不详时列出交节前后的两组结果。
+- [SmartBaZi](https://smartbazi.com/zh-tw) - 多语种真太阳时八字排盘工具，免费提供四柱、十神、五行与十年大运，另提供付费 AI 深度解读。
 
 ## 奇门遁甲 (Qi Men Dun Jia)
 
