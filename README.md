@@ -36,6 +36,7 @@ Zi Wei Dou Shu is a form of Chinese astrology that maps a birth chart onto a 12-
 - [iztro](https://github.com/sylarlong/iztro) - TypeScript library for Zi Wei Dou Shu (紫微斗数) charts with palace, star, and luck-cycle data.
 - [py-iztro](https://github.com/x-haose/py-iztro) - API-compatible Python port of iztro for Zi Wei Dou Shu (紫微斗数) chart generation.
 - [ziwei-chart-calculator](https://github.com/kcy1989/ziwei-chart-calculator) - WordPress plugin for interactive Zi Wei Dou Shu (紫微斗数) charts in the Zhong Zhou school (中州派) style.
+- [ziwei-bazi-kline](https://github.com/wuqustar/ziwei-bazi-kline) - Deterministic browser-native BaZi & Zi Wei Dou Shu charting engine with True Solar Time, historical DST, pre-1982 Malaysia/Singapore meridian handling, and a "Lines of Fate" annual candlestick chart. Zero dependencies, MIT.
 
 ## 八字 (BaZi)
 
@@ -51,6 +52,7 @@ BaZi (八字, "Eight Characters") is a Chinese astrological system that derives 
 - [mystilight-8char](https://github.com/mystilight/mystilight-8char) - Dependency-free JavaScript BaZi (八字) library with a full Shen Sha (神煞) system from Yuan Hai Zi Ping.
 - [NorthStar Fate](https://northstarfate.com/) - Free BaZi (八字) web calculator with luck pillars, true solar time, and historical time zones.
 - [Shanyin Skills](https://github.com/East-ES/shanyin-skills) - Offline BaZi (八字) tools that show both charts when the birth time on a boundary date is unknown.
+- [ziwei-bazi-kline](https://github.com/wuqustar/ziwei-bazi-kline) - Deterministic browser-native BaZi & Zi Wei Dou Shu charting engine with True Solar Time, historical DST, pre-1982 Malaysia/Singapore meridian handling, and a "Lines of Fate" annual candlestick chart. Zero dependencies, MIT.
 
 ## 奇门遁甲 (Qi Men Dun Jia)
 
