@@ -51,6 +51,7 @@ BaZi (八字, "Eight Characters") is a Chinese astrological system that derives 
 - [mystilight-8char](https://github.com/mystilight/mystilight-8char) - Dependency-free JavaScript BaZi (八字) library with a full Shen Sha (神煞) system from Yuan Hai Zi Ping.
 - [NorthStar Fate](https://northstarfate.com/) - Free BaZi (八字) web calculator with luck pillars, true solar time, and historical time zones.
 - [Shanyin Skills](https://github.com/East-ES/shanyin-skills) - Offline BaZi (八字) tools that show both charts when the birth time on a boundary date is unknown.
+- [Xiaobazi 小八字](https://xiaobazi.com/) - Free BaZi (八字) chart in Simplified and Traditional Chinese, with paid HK$29 topic reports.
 
 ## 奇门遁甲 (Qi Men Dun Jia)
 
